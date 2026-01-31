@@ -1,0 +1,4 @@
+ml_dtypes==0.5.4
+protobuf==6.33.5
+tensorboard==2.20.0
+wrapt==2.0.1
